@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Flecha" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/janela</item>
+    </style>
+    <color name="janela">#101219</color>
+</resources>

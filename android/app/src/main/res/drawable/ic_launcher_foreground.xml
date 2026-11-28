@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Três setas coloridas. Área segura: 33..75 de 108 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#2EC4FF" android:strokeWidth="6" android:strokeLineCap="round"
+        android:pathData="M36,42h26" />
+    <path android:fillColor="#2EC4FF" android:pathData="M62,35l10,7l-10,7z" />
+    <path android:strokeColor="#FFB020" android:strokeWidth="6" android:strokeLineCap="round"
+        android:pathData="M44,74v-14" />
+    <path android:fillColor="#FFB020" android:pathData="M37,60l7,-10l7,10z" />
+    <path android:strokeColor="#FF5C7A" android:strokeWidth="6" android:strokeLineCap="round"
+        android:pathData="M72,64h-12" />
+    <path android:fillColor="#FF5C7A" android:pathData="M60,57l-10,7l10,7z" />
+</vector>

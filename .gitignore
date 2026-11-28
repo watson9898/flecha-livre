@@ -1,0 +1,14 @@
+# build e caches do Android/Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+*.iml
+.idea/
+# APK gerado (fica só no PC)
+*.apk
+CLAUDE.md
+historico/
+.claude/
+*.lnk

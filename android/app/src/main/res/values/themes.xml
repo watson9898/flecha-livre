@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flecha Livre</string>
+    <style name="Theme.Flecha" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/janela</item>
+    </style>
+    <color name="janela">#F1EFEA</color>
+    <color name="icone_fundo">#F1EFEA</color>
+</resources>
