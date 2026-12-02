@@ -1,0 +1,58 @@
+/* Flecha Livre — mesmas cores do app Android (claro e escuro). */
+:root {
+  --bg: #F1EFEA; --ink: #23263A; --sub: #6E7389; --card: #FFFFFF; --locked: #E3E0D8; --faded: #B4B1A8;
+  --gold: #F2A900; --accent: #23263A; --on-accent: #FFFFFF; --tileA: #3A3F5C; --tileB: #23263A; --heart: #E5383B;
+  --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+:root[data-dark="1"] {
+  --bg: #101219; --ink: #E6E8F0; --sub: #9096AE; --card: #1B1E2A; --locked: #181A24; --faded: #464B60;
+  --gold: #FFC23D; --accent: #E6E8F0; --on-accent: #101219; --tileA: #3A4060; --tileB: #2A2E46;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); overflow: hidden; }
+body { font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; -webkit-user-select: none; user-select: none; overscroll-behavior: none; }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; }
+button:disabled { opacity: .4; cursor: default; }
+#app { height: 100%; display: flex; flex-direction: column; padding: calc(var(--safe-top) + 12px) 14px calc(var(--safe-bottom) + 12px); max-width: 720px; margin: 0 auto; }
+
+.head { position: relative; text-align: center; }
+.head h1 { margin: 4px 0 2px; font-size: 34px; font-weight: 900; letter-spacing: -0.5px; }
+.head .sub { color: var(--sub); font-size: 13px; }
+.theme { position: absolute; right: 0; top: 4px; font-size: 24px; width: 44px; height: 44px; }
+.row { display: flex; align-items: center; gap: 10px; }
+.between { justify-content: space-between; }
+.stars-total { color: var(--gold); font-weight: 700; }
+.btn { border-radius: 99px; padding: 11px 18px; font-weight: 700; }
+.btn.primary { background: var(--accent); color: var(--on-accent); }
+.btn.outline { border: 1.5px solid var(--faded); }
+.btn.gold { background: var(--gold); color: #101219; }
+.btn.big { height: 52px; flex: 1; }
+.grid { flex: 1; overflow-y: auto; display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; padding: 12px 0 16px; align-content: start; -webkit-overflow-scrolling: touch; }
+.tile { aspect-ratio: .85; border-radius: 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--tileA), var(--tileB)); color: #fff; }
+.tile b { font-size: 20px; font-weight: 900; }
+.tile small { color: #FFD45C; font-size: 10px; }
+.tile.done { background: linear-gradient(135deg, #1FAA59, #168A47); }
+.tile.locked { background: var(--locked); color: var(--faded); }
+
+.level-title { font-size: 26px; font-weight: 900; flex: 1; text-align: center; margin-right: 80px; }
+.game-row { display: flex; align-items: center; width: 100%; margin: 6px 0; padding: 18px 20px; border-radius: 16px; background: var(--card); font-size: 20px; font-weight: 700; }
+.game-row.locked { background: var(--locked); color: var(--faded); }
+.game-row .stars { margin-left: auto; font-size: 20px; }
+.st-on { color: var(--gold); } .st-off { color: var(--faded); }
+.hint-line { color: var(--sub); font-size: 13px; text-align: center; margin-top: 16px; }
+
+.play-head .info b { display: block; font-size: 17px; }
+.play-head .info small { color: var(--sub); font-size: 12px; }
+.hearts { margin-left: auto; color: var(--heart); font-size: 24px; letter-spacing: 2px; }
+.tip { color: var(--sub); font-size: 11px; text-align: center; margin: 4px 0; }
+#board { flex: 1; width: 100%; min-height: 0; touch-action: none; display: block; }
+.controls { display: flex; gap: 10px; margin-top: 8px; }
+.controls .btn { height: 52px; }
+
+.dialog { position: fixed; inset: 0; background: rgba(0, 0, 0, .45); display: grid; place-items: center; z-index: 10; padding: 24px; }
+.dialog.hidden { display: none; }
+.dialog-c { background: var(--card); border-radius: 24px; padding: 24px; width: 100%; max-width: 340px; text-align: center; display: flex; flex-direction: column; gap: 8px; }
+.dialog-c h2 { margin: 0 0 4px; font-size: 26px; font-weight: 900; }
+.dialog-c .big-stars { font-size: 40px; margin-bottom: 10px; }
+.dialog-c .btn { height: 50px; width: 100%; }
+.dialog-c p { color: var(--sub); margin: 0 0 10px; }

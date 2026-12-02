@@ -12,3 +12,5 @@ CLAUDE.md
 historico/
 .claude/
 *.lnk
+# Cloudflare
+.wrangler/
